@@ -18,28 +18,31 @@ The Expenses Tracker App is a robust financial management solution developed usi
 - MySQL
 - Thymeleaf
 - Bootstrap
+- **Docker 🐳
+- Docker Compose ⚡**
 
 ## Features
 - **User Authentication and Authorization:** Securely sign up, sign in, and access the app with built-in authentication and authorization.
 - **CRUD Operations:** Perform essential financial tracking actions such as adding, reading, updating, and deleting expenses.
 - **Filtering:** Utilize the filtering feature to efficiently sort and view expenses based on various criteria.
+- **Dockerized Setup: Run the entire app + MySQL using Docker containers
+**
 
-## Getting Started
-1. **Clone the Repository:**
-`git clone https://github.com/your-username/expenses-tracker.git`
+Getting Started (Docker Way 🚀)
 
-2. **Configure Database:**
-Set up MySQL database and update the application.properties file with your database configuration.
+1. Clone the Repository
+git clone https://github.com/your-username/Expenses-Tracker-WebApp.git
+cd Expenses-Tracker-WebApp
 
-3. **Build and Run:**
-Build the project using your preferred IDE or with Maven:
-`mvn clean install`.
+2. Run with Docker Compose
+docker-compose up --build
 
-4. **Run the application:**
-`java -jar target/expenses-tracker.jar`.
+This will:
+Build and run the Spring Boot app inside a container
+Start a MySQL container with the configured database
 
-5. **Access the App:**
-Open your web browser and navigate to `http://localhost:8080`.
+3. Access the Application
+Open browser → http://localhost:8080
 
 ## ScreenShots
 ![Example Image](screenshots/1.png) <br>
@@ -52,7 +55,7 @@ Open your web browser and navigate to `http://localhost:8080`.
 ![Example Image](screenshots/8.png) <br>
 
 ## Contributions
-Contributions are welcome! If you find a bug or have suggestions for improvement, feel free to open an issue or create a pull request.
+Docker Setup → Added by me
 
 ## License
 This project is licensed under the MIT License.
