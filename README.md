@@ -18,8 +18,8 @@ The Expenses Tracker App is a robust financial management solution developed usi
 - MySQL
 - Thymeleaf
 - Bootstrap
-- **Docker 🐳
-- Docker Compose ⚡**
+- **Docker 🐳**
+- **Docker Compose ⚡**
 
 ## Features
 - **User Authentication and Authorization:** Securely sign up, sign in, and access the app with built-in authentication and authorization.
@@ -36,10 +36,9 @@ cd Expenses-Tracker-WebApp
 
 2. Run with Docker Compose
 docker-compose up --build
-
-This will:
-Build and run the Spring Boot app inside a container
-Start a MySQL container with the configured database
+  (This will:
+  Build and run the Spring Boot app inside a container
+  Start a MySQL container with the configured database)
 
 3. Access the Application
 Open browser → http://localhost:8080
@@ -55,7 +54,7 @@ Open browser → http://localhost:8080
 ![Example Image](screenshots/8.png) <br>
 
 ## Contributions
-Docker Setup → Added by me
+**Docker Setup → Added by me**
 
 ## License
 This project is licensed under the MIT License.
