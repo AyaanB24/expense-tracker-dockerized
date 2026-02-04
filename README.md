@@ -31,7 +31,7 @@ The Expenses Tracker App is a robust financial management solution developed usi
 Getting Started (Docker Way 🚀)
 
 1. Clone the Repository
-git clone https://github.com/your-username/Expenses-Tracker-WebApp.git
+git clone https://github.com/your-username/Expenses-Tracker-WebApp.git 
 cd Expenses-Tracker-WebApp
 
 2. Run with Docker Compose
